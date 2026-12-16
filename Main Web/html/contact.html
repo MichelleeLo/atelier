@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <title>Atelier | Contact</title>
+  <!-- External CSS Method -->
+  <link rel="stylesheet" href="/Main Web/styles/contact.css">
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <div class="left-side">
+        <div class="address details">
+          <i class="fas fa-map-marker-alt"></i>
+          <div class="topic">Address</div>
+          <div class="text-one">Movieland Street, New Beverly Hills</div>
+          <div class="text-two">Cikarang, Bekasi, West Java</div>
+        </div>
+        <div class="phone details">
+          <i class="fas fa-phone-alt"></i>
+          <div class="topic">Phone</div>
+          <div class="text-one">+62 852 5508 0366</div>
+          
+        </div>
+        <div class="email details">
+          <i class="fas fa-envelope"></i>
+          <div class="topic">Email</div>
+          <div class="text-one">lomichelle@gmail.com</div>
+        
+        </div>
+      </div>
+      <div class="right-side">
+        <div class="topic-text">Send us a message</div>
+        <p>If you have any problems or suggestions related to the products, etc. Don't hesitate to contact us. It's our pleasure to help you :)</p>
+      <form id="contact-form">
+        <div class="input-box">
+          <input type="text" name="name" placeholder="Enter your name" aria-label="Name" required>
+        </div>
+        <div class="input-box">
+          <input type="email" name="email" placeholder="Enter your email" aria-label="Email" required>
+        </div>
+        <div class="input-box message-box">
+          <textarea name="message" placeholder="Enter your message" aria-label="Message" required></textarea>
+        </div>
+        <div class="button">
+          <input type="submit" value="Send Now">
+        </div>
+      </form>
+      <p id="contact-status" class="contact-status" role="status"></p>
+    </div>
+    </div>
+  </div>
+
+  <!-- Inline CSS Method: Used for one-off decorative overlay -->
+  <div class="filter" aria-hidden="true"></div>
+
+  <!-- Table now uses unified external CSS styling -->
+  <table>
+      <tr>
+          <th>#</th>
+          <th>Contact this number if you are from this country:</th>
+          <th>Number</th>
+      </tr>
+      <tr>
+          <td>1</td>
+          <td>German</td>
+          <td>+49 (0)2284333112</td>
+      </tr>
+      <tr>
+          <td>2</td>
+          <td>Italy</td>
+          <td>+39 0230453420</td>
+      </tr>
+      <tr>
+          <td>3</td>
+          <td>Australia</td>
+          <td>+61 0419558256</td>
+      </tr>
+      <tr>
+          <td>4</td>
+          <td>South Korea</td>
+          <td>1588-0001</td>
+      </tr>
+      <tr>
+          <td>5</td>
+          <td>Japan</td>
+          <td>0570-046-666</td>
+      </tr>
+      <tr>
+          <td>6</td>
+          <td>America</td>
+          <td>1-480-418-5011</td>
+      </tr>
+  </table>
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("contact-status").textContent = "Thank you. Your message is ready for the Atelier team.";
+      event.target.reset();
+    });
+  </script>
+</body>
